@@ -1,17 +1,1 @@
-{
-  "name": "SoapFlow Distribution ERP",
-  "short_name": "SoapFlow",
-  "start_url": "./",
-  "scope": "./",
-  "display": "standalone",
-  "background_color": "#f4f7f4",
-  "theme_color": "#173d32",
-  "icons": [
-    {
-      "src": "icon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
-      "purpose": "any maskable"
-    }
-  ]
-}
+{"name":"SoapFlow ERP 2.0","short_name":"SoapFlow","description":"Offline-first soap distribution ERP","start_url":"./","scope":"./","display":"standalone","orientation":"portrait-primary","background_color":"#f5f7f5","theme_color":"#123d32","icons":[{"src":"./icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
